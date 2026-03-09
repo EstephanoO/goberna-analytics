@@ -30,8 +30,19 @@ yarn-debug.log*
 yarn-error.log*
 .pnpm-debug.log*
 
-# env files (can opt-in for committing if needed)
-.env*
+# env files — NUNCA commitear tokens
+.env
+.env.local
+.env*.local
+
+# Sí commitear el ejemplo
+!.env.example
+
+# Datos crudos de scrapers (pueden ser grandes)
+/data/raw/
+
+# Drizzle migrations generadas
+/drizzle/
 
 # vercel
 .vercel
